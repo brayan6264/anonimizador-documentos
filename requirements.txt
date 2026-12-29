@@ -1,0 +1,4 @@
+PyMuPDF==2.3
+openpyxl==3.1.5
+openai==3.74.1
+pytest==9.2.0

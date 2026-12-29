@@ -1,0 +1,11 @@
+# Datos con información personal y claves: nunca se suben.
+/datos/
+/salida/
+/secretos/
+.env
+*.log
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+*.xlsx
